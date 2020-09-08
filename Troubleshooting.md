@@ -1,4 +1,3 @@
-# Troubleshooting
 This section contains a list of potential issues and known solutions and/or workarounds.
 
 ## TLS Negotiation
