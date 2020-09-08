@@ -1,4 +1,3 @@
-# Stanlab API
 The Stanlab API is organized around REST. The API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.
 
 The scope of Stanlab is requisition of laboratory tests to Stanlab Requisition API compatible services, and submission of samples, and laboratory tests to Stanlab Reporting API compatible systems. For more information, please refer to the OpenAPI and GraphQL Docs.
