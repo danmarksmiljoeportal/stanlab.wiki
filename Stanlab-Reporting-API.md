@@ -1,4 +1,3 @@
-# Stanlab Reporting API
 The Stanlab Reporting API is a service interface specification for submission and reporting of samples and laboratory test. The API is implemented and hosted in the system's existing infrastructure as a standalone service or as an extension to an existing service infrastructure.
 
 The Stanlab Requisition API is not publicly available - all requests are generated internally from the Stanlab API. For more information on how to build third party applications or integrations, please refer to the general Stanlab API.
