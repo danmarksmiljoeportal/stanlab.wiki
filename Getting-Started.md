@@ -1,4 +1,3 @@
-# Getting Started
 This tutorial demonstrates how to auto-generate a C# client SDK using the OpenAPI v3 specification. Open source and commercial tools for client/server SDK generation are available for the most popular programming languages. A list of recognized tools is available here: https://openapi.tools.
 
 The following example uses NSwag CLI to generate a C# client library and ASP.NET controller stubs.
