@@ -1,4 +1,3 @@
-# OpenAPI Docs
 Links to OpenAPI Docs
 
 ## Stanlab API
