@@ -1,4 +1,3 @@
-# Errors
 Danmarks Miljøportal uses HTTP response status codes to indicate the success or failure of your API requests. If your request fails, the server returns an error using the appropriate status code.
 
 In general, there are three status code ranges you can expect:
