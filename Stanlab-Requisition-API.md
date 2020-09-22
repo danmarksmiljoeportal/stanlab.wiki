@@ -27,6 +27,14 @@ All tokens issued and signed by Stanlab STS will have the following claims:
 Hint: https://www.jwt.io for debugging JWT tokens.
 
 
+## API Authorization
+Setting up authorization in a Stanlab Requisition API compatible service requires a valid audience and issuer. The audience is issued by Danmarks Miljøportal per request and will have the following format: `requisition-api:laboratory` where laboratory is the endpoint identifier determined by Danmarks Miljøportal.
+
+The issuer is `https://stanlab-api.test.miljoeportal.dk` or `https://stanlab-api.miljoeportal.dk` for the TEST and PROD environment respectively. More information on the security requirements can be found in the OpenID Connect discovery document that is available on `/.well-known/openid-configuration` relative to the issuer address. Most modern programming languages/frameworks support automatic discovery using the issuer address (authority) and will automatically set up the validation such as signing validation.
+
+There are no required scopes as all requests to the service is authorized and managed by the Stanlab API.
+
+
 ## Scope and Implementation Guidelines
 The Stanlab Requisition API compatible service must use the `vat` claim for command authorization and query result limitation. That is, the API must determine the boundaries for commands and queries based on the requesting user's organization. For example, the API must only return a list of available contracts and billing accounts in the scope of the user's organization context.
 
