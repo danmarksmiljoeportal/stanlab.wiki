@@ -28,7 +28,7 @@ Hint: https://www.jwt.io for debugging JWT tokens.
 
 
 ## API Authorization
-Setting up authorization in a Stanlab Requisition API compatible service requires a valid audience and issuer. The audience is issued by Danmarks Miljøportal per request and will have the following format: `requisition-api:laboratory` where laboratory is the endpoint identifier determined by Danmarks Miljøportal.
+Setting up authorization in a Stanlab Requisition API compatible service requires a valid audience and issuer. The audience is issued by Danmarks Miljøportal per request and will have the following format: `requisition-api:endpoint` where endpoint is the endpoint identifier issued by Danmarks Miljøportal, e.g. `laboratory`.
 
 The issuer is `https://stanlab-api.test.miljoeportal.dk` or `https://stanlab-api.miljoeportal.dk` for the TEST and PROD environment respectively. More information on the security requirements can be found in the OpenID Connect discovery document that is available on `/.well-known/openid-configuration` relative to the issuer address. Most modern programming languages/frameworks support automatic discovery using the issuer address (authority) and will automatically set up the validation such as signing validation.
 
