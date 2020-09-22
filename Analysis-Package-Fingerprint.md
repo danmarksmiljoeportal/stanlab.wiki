@@ -48,7 +48,6 @@ public static class PackageAnalysisFingerprintGenerator
         int result = parameter << 7;
         result ^= fraction >> 11;
         result ^= unit << 13;
-        //result ^= analysis.Method >> 17;
 
         return result;
     }
