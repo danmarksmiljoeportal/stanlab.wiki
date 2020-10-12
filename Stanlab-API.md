@@ -30,9 +30,5 @@ The Stanlab API is documented using the OpenAPI Specification. OpenAPI Specifica
 
 The OpenAPI specification is available here: https://stanlab-api.test.miljoeportal.dk/openapi. Please refer to the sample projects for guides on how to generate a client library implementation (SDK) in your preferred programming language and framework.
 
-`TODO: Documentation is incomplete`
-
 ## GraphQL Docs
 https://stanlab-api.test.miljoeportal.dk/graphql
-
-`TODO: Documentation is incomplete`
