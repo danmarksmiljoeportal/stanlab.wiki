@@ -47,6 +47,12 @@ The documented API methods must be implemented and secured using the Stanlab STS
 The OpenAPI specification is available here: https://stanlab-api.test.miljoeportal.dk/openapi/stanlab-requisition-api.html. Please refer to the sample projects for guides on how to generate server stubs in your preferred programming language and framework.
 
 
+## Versioning
+The Stanlab Requisition API is versioned in the OpenAPI specification. We recommend that third party implementations are versioned using URL Versioning by defining the version relative to the base url, i.e. `https://stanlab-requisition-api.thirdparty.com/v1` for version `v1`. Please note that this is not a requirement.
+
+The latest version of the API is `v1`.
+
+
 ## Class Diagrams
 
 ### Stanlab Requisition API Requests
