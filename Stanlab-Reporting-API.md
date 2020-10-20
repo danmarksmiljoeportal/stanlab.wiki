@@ -36,11 +36,17 @@ There are no required scopes as all requests to the service is authorized and ma
 
 
 ## OpenAPI Docs
-The Stanlab Requistion API is documented using the OpenAPI Specification. OpenAPI Specification (formerly Swagger Specification) is an API description format for REST APIs.
+The Stanlab Reporting API is documented using the OpenAPI Specification. OpenAPI Specification (formerly Swagger Specification) is an API description format for REST APIs.
 
 The documented API methods must be implemented and secured using the Stanlab STS as token authority.
 
 The OpenAPI specification is available here: https://stanlab-api.test.miljoeportal.dk/openapi/stanlab-reporting-api.html. Please refer to the sample projects for guides on how to generate server stubs in your preferred programming language and framework.
+
+
+## Versioning
+The Stanlab Reporting API is versioned in the OpenAPI specification. We recommend that third party implementations are versioned using URL Versioning by defining the version relative to the base url, i.e. `https://stanlab-reporting-api.thirdparty.com/v1` for version `v1`. Please note that this is not a requirement.
+
+The latest version of the API is `v1`.
 
 
 ## Class Diagrams
