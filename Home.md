@@ -33,4 +33,4 @@ List of Stanlab Reporting API compatible services and status:
 | Name  | Responsible          | Status            |
 | ----- | -------------------- | ----------------- |
 | VanDa | Danmarks Miljøportal | Under development |
-| PULS  | Danmarks Miljøportal | Under development |
+| PULS  | Danmarks Miljøportal | Testing           |
