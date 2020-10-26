@@ -20,7 +20,7 @@ List of Stanlab Requisition API compatible services and status:
 | ---------------------------- | ----------------- |
 | Eurofins Miljø A/S           | Testing           |
 | ALS Denmark A/S              | Under development |
-| Miljøstyrelsens Laboratorium | Under development |
+| Miljøstyrelsens Laboratorium | Testing           |
 
 
 ## Stanlab Reporting API
