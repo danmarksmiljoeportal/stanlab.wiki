@@ -76,6 +76,6 @@ Before your integration can be launched in production, you are obligated to setu
     - Invalid token issuer
     - Expired tokens
 
-6. The service must return a HTTP status code 403 for forbidden requests defined by the reporting endpoint.
+6. The service must return a HTTP status code 403 for forbidden requests defined by the integration partner.
 
 7. The general response time for any request should be less than 5 seconds excluding potential warm-up time.
