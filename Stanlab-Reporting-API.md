@@ -59,7 +59,7 @@ The latest version of the API is `v1`.
 
 
 ## Register your integration
-Before your integration can be launched in production, you are obligated to setup a technical review of your application and complete the Stanlab third-party integration tests. For more information, please contact Danmarks Miljøportal support at support@mijloeportal.dk.
+Before your integration can be launched in production, you are obligated to setup a technical review of your application and complete the Stanlab third-party integration tests. For more information, please contact Danmarks Miljøportal support at support@miljoeportal.dk.
 
 ### Non-functional Requirements
 1. The API endpoint must be publicly available or accessible from the Stanlab API server farm
