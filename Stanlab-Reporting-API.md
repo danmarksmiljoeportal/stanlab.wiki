@@ -60,3 +60,22 @@ The latest version of the API is `v1`.
 
 ## Register your integration
 Before your integration can be launched in production, you are obligated to setup a technical review of your application and complete the Stanlab third-party integration tests. For more information, please contact Danmarks Miljøportal support at support@mijloeportal.dk.
+
+### Non-functional Requirements
+1. The API endpoint must be publicly available or accessible from the Stanlab API server farm
+
+2. The service must reject any request on protocols other than HTTPS.
+
+3. The cryptographic protocol must be TLS 1.2 or higher
+
+4. The SSL certificate must be valid and issued by a trusted certificate authority (CA).
+
+5. The service must return a HTTP status code 401 for unauthorized requests, i.e.
+    - Missing or incorrectly formed token
+    - Invalid signature
+    - Invalid token issuer
+    - Expired tokens
+
+6. The service must return a HTTP status code 403 for forbidden requests defined by the reporting endpoint.
+
+7. The general response time for any request should be less than 5 seconds excluding potential warm-up time.
