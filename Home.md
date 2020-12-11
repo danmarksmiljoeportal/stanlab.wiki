@@ -19,7 +19,7 @@ List of Stanlab Requisition API compatible services and status:
 | Laboratory                   | Status            |
 | ---------------------------- | ----------------- |
 | Eurofins Miljø A/S           | Testing           |
-| ALS Denmark A/S              | Under development |
+| ALS Denmark A/S              | Testing           |
 | Miljøstyrelsens Laboratorium | Testing           |
 
 
@@ -32,5 +32,5 @@ List of Stanlab Reporting API compatible services and status:
 
 | Name  | Responsible          | Status            |
 | ----- | -------------------- | ----------------- |
-| VanDa | Danmarks Miljøportal | Under development |
+| VanDa | Danmarks Miljøportal | Testing           |
 | PULS  | Danmarks Miljøportal | Testing           |
