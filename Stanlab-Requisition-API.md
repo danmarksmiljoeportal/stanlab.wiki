@@ -6,7 +6,7 @@ The Stanlab Requisition API is not publicly available - all requests are generat
 ## Generel requirements and prerequisites
 * REST service supporting JSON as primary data format
 * HTTPS only
-* Public endpoint or Stanlab backend service (domain) whitelisted
+* Public endpoint
 * Adhere to the general principles and standards of REST API implementations
 
 
@@ -67,7 +67,7 @@ Before your integration can be launched in production, you are obligated to setu
 
 
 ### Non-functional Requirements
-1. The API endpoint must be publicly available or accessible from the Stanlab API server farm
+1. The API endpoint must be publicly available
 
 2. The service must reject any request on protocols other than HTTPS.
 
