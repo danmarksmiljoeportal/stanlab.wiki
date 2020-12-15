@@ -6,7 +6,7 @@ The Stanlab Reporting API is not publicly available - all requests are generated
 ## Generel requirements and prerequisites
 * REST service supporting JSON as primary data format
 * HTTPS only
-* Public endpoint or Stanlab backend service (domain) whitelisted
+* Public endpoint
 * Adhere to the general principles and standards of REST API implementations
 
 
