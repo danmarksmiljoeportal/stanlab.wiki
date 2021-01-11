@@ -45,27 +45,30 @@ public static class PackageAnalysisFingerprintGenerator
 
     private static int GenerateAnalysisHashCode(int parameter, int fraction, int unit)
     {
-        int result = parameter << 7;
-        result ^= fraction >> 11;
-        result ^= unit << 13;
+        int result = parameter;
+        result ^= fraction << 14;
+        result ^= unit << 20;
 
         return result;
     }
 
-    private static uint GenerateAnalysisPackageHashCode(IEnumerable<(int Parameter, int Fraction, int Unit)> analysisPackage)
+    private static uint GenerateAnalysisPackageHashCode(IEnumerable<(int Parameter, int Fraction, int Unit)> analyses)
     {
-        var result = int.MaxValue;
+        int seed = 17;
+        int factor = 31;
 
-        var distinctAnalysisPackageHashCode = analysisPackage
+        int hash = seed;
+
+        var hashcodes = analyses
             .Select(x => GenerateAnalysisHashCode(x.Parameter, x.Fraction, x.Unit))
             .Distinct();
 
-        foreach (var hashCode in distinctAnalysisPackageHashCode)
+        foreach (var hashcode in hashcodes)
         {
-            result ^= hashCode;
+            hash = (hash * factor) + hashcode;
         }
 
-        return (uint)Math.Abs(result);
+        return (uint)Math.Abs(hash);
     }
 
     private static string GenerateSaltedAlphabet(uint hashCode)
