@@ -9,20 +9,6 @@ The Stanlab project contains three OpenAPI specifications.
 The Stanlab API defines a set of operations for a middleware implementation supporting distribution of messages between Stanlab Requisition API and Stanlab Reporting API compatible services. The middleware is developed and hosted by Danmarks Miljøportal who is also responsible for the registration of compatible service providers. The implementation also features a set of services for querying status and historical events.
 
 
-## Stanlab Requisition API
-The Stanlab Requisition API defines a set of operations for requisition of laboratory tests, i.e. ordering analyses, on samples.
-
-The project contains a reference implementation of the API, but the real world implementations are solely third parties, i.e. contract laboratories.
-
-List of Stanlab Requisition API compatible services and status:
-
-| Laboratory                   | Status            |
-| ---------------------------- | ----------------- |
-| Eurofins Miljø A/S           | Testing           |
-| ALS Denmark A/S              | Testing           |
-| Miljøstyrelsens Laboratorium | Testing           |
-
-
 ## Stanlab Reporting API
 The Stanlab Reporting API defines a set of operations for submission and reporting of samples and laboratory test.
 
@@ -32,5 +18,5 @@ List of Stanlab Reporting API compatible services and status:
 
 | Name  | Responsible          | Status            |
 | ----- | -------------------- | ----------------- |
-| VanDa | Danmarks Miljøportal | Testing           |
-| PULS  | Danmarks Miljøportal | Testing           |
+| VanDa | Danmarks Miljøportal | In production     |
+| PULS  | Danmarks Miljøportal | In production     |
