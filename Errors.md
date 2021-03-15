@@ -20,5 +20,3 @@ In general, there are three status code ranges you can expect:
 Some `4xx` errors that could be handled programmatically include an error code — a short string with a brief explanation — as a value for code. 
 
 Below is a list of possible error codes that can be returned, along with additional information about how to resolve them.
-
-`TODO: Documentation is incomplete`
