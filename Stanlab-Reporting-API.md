@@ -19,7 +19,7 @@ All tokens issued and signed by Stanlab STS will have the following claims:
 
 | Type    | Description                                                                           | Example value                        |
 | ------- | ------------------------------------------------------------------------------------- | ------------------------------------ |
-| `sub`   | Unique user identifier (GUID)                                                         | 2a4a6f75-bc15-4845-b85d-78312cb4dc24 |
+| `sub`   | Unique user identifier                                                                | 2a4a6f75-bc15-4845-b85d-78312cb4dc24 |
 | `name`  | The user's full name                                                                  | Torben Wandall                       |
 | `email` | The user's email address                                                              | towan@mst.dk                         |
 | `vat`   | Company, i.e. country code and country specific company ID (CVR for Danish companies) | DK25798376                           |
