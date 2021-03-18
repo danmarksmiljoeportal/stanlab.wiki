@@ -4,15 +4,23 @@ Stanlab is an open standard for exchanging laboratory related data between parti
 
 The Stanlab project contains three OpenAPI specifications.
 
+Links to OpenAPI Docs
+
 
 ## Stanlab API
 The Stanlab API defines a set of operations for a middleware implementation supporting distribution of messages between Stanlab Requisition API and Stanlab Reporting API compatible services. The middleware is developed and hosted by Danmarks Miljøportal who is also responsible for the registration of compatible service providers. The implementation also features a set of services for querying status and historical events.
+
+### OpenAPI Docs
+https://stanlab-api.test.miljoeportal.dk/openapi
 
 
 ## Stanlab Reporting API
 The Stanlab Reporting API defines a set of operations for submission and reporting of samples and laboratory test.
 
 The project contains a reference implementation of the API and a set of live systems hosted by Danmarks Miljøportal. The Stanlab Reporting API, however, is an open standard and not limited to infrastructure og hosting environment of Danmarks Miljøportal.
+
+### OpenAPI Docs
+https://stanlab-api.test.miljoeportal.dk/openapi/stanlab-reporting-api.html
 
 List of Stanlab Reporting API compatible services and status:
 
