@@ -15,8 +15,7 @@ http://oioubl.info/Classes/da/Invoice.AccountingCustomerParty.html
 ## OrderReference
 This field is used by the applicant to indicate an order reference, i.e. the customers internal number for the order. For example, a case number, account number, or an order number. This field is used by the laboratory to determine which requisitions may be billed on the same invoice.
 
-Examples
-`Case 23000` `Nyropsgade 30 Construction site` `Account no. 20001`
+Examples: `Case 23000` `Nyropsgade 30 Construction site` `Account no. 20001`
 
 ### OIOUBL Mapping
 `Invoice.OrderReference.ID`
@@ -33,8 +32,7 @@ This field is currently not implemented in Stanlab!
 ## OrderLineReference
 This field is used for identification of the requisition/sample on the invoice line. This field will likely be generated automatically by the system.
 
-Examples:
-`Sample 1 of 26` `Aalborg Renseanlæg Tilløb - december` `Nyropsgade 30, 3 meters depth`, `FYN200100, Water chemistry - 12 March 2021`
+Examples: `Sample 1 of 26` `Aalborg Renseanlæg Tilløb - december` `Nyropsgade 30, 3 meters depth` `FYN200100, Water chemistry - 12 March 2021`
 
 ### OIOUBL Mapping
 `Invoice.InvoiceLine.Item.Description`
