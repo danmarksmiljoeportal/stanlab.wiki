@@ -24,11 +24,10 @@ Examples
 http://oioubl.info/Classes/da/Invoice.OrderReference.html
 
 
-## Contact
+## PersonRefereence
 The field is used by the applicant to indicate a person reference. 
 
-### OIOUBL Mapping
-PersonReference (Personreference)
+This field is currently not implemented in Stanlab!
 
 
 ## OrderLineReference
