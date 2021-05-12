@@ -11,7 +11,6 @@ In general, there are three status code ranges you can expect:
 | 200 - OK                           | Everything worked as expected.                                                                                            |
 | 400 - Bad Request                  | The request was unacceptable, often due to missing a required parameter.                                                  |
 | 401 - Unauthorized                 | Something is wrong with your token, often it has expired.                                                                 |
-| 402 - Request Failed               | The parameters were valid but the request failed.                                                                         |
 | 403 - Forbidden                    | You do not have access to the requested resource.                                                                         |
 | 404 - Not Found                    | The requested resource doesn't exist.                                                                                     |
 | 429 - Too Many Requests            | Too many requests hit the API too quickly. We recommend an exponential backoff of your requests.                          |
