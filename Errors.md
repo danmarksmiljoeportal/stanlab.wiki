@@ -18,5 +18,3 @@ In general, there are three status code ranges you can expect:
 | 500, 502, 503, 504 - Server Errors | This means that something is wrong on our end, and if it doesn't resolve within a couple of days, please reach out to us. |
 
 Some `4xx` errors that could be handled programmatically include an error code — a short string with a brief explanation — as a value for code. 
-
-Below is a list of possible error codes that can be returned, along with additional information about how to resolve them.
